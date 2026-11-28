@@ -1,0 +1,24 @@
+# Core
+torch>=2.1.0
+torchvision>=0.16.0
+numpy>=1.26.0
+scipy>=1.13.0
+
+# Medical imaging
+monai>=0.8.0
+nibabel>=5.2.0
+medpy>=0.5.0
+scikit-image>=0.24.0
+
+# LLM / Multi-modal
+transformers>=4.32.0
+peft>=0.5.0
+einops>=0.4.0
+accelerate>=1.0.0
+
+# Data
+pandas>=2.0.0
+openpyxl>=3.1.0
+
+# Training utilities
+tensorboardX>=2.1
